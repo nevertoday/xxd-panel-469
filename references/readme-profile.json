@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 469｜Three-Scene Monoline: keeps the photograph and turns its subject, carried objects and scene imagery into three shorthand scenes of even-weight single-colour monoline on a light warm ground, set side by side on one shared ground line, with open contours, a few solid spot fills, and one hue taken from the photo's main colour. The group is a small centred cluster with wide margins; two-character captions sit above each scene, and a bold rounded wordmark, the largest element, names a specific object or place below, lettered like a shop sign with the same pen, in any language, Chinese in simplified characters when used, with no reflective musings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-469 or asks for a monoline three-scene strip, single-colour brand line drawing, shared ground line or rounded shop-sign wordmark from a photo.",
+  "short_description": "单线三景：把照片收成同一地平线上的三段单色简笔，下面配一个粗圆字标",
+  "zh-CN": {
+    "name": "单线三景",
+    "tagline": "把照片收成同一地平线上的三段单色简笔，下面配一个粗圆字标。",
+    "look": "上半留着原照片，真实的摄影风貌还在，主体、随身物件和地点都认得出来。下半是浅暖底上的单色简笔，色相取自照片的主色，只用这一色，高调的浅底对着沉稳的墨线，纯度收着；线一律等粗，轮廓敞开，只有零星实心块面，造型靠一笔匀净的线站住。主体、随身物件和场景收成沿同一条地平线并排的三段小景，整组图文只占下半中央一小簇，沿中轴对齐，四边留得很宽，不碰画边，空白处不加任何装饰。每段上方一行两字图注，下面居中一个组里最大的粗圆字标，字标即标题，取照片里的具体物件或地点，字和线像同一支笔写成的店招，不写感悟；文字不限语种，用到中文时为简体。",
+    "traits": [
+      "等粗单色单线",
+      "同一地平线的三段小景",
+      "浅暖底与开放轮廓",
+      "居中的粗圆字标",
+      "一行两字图注"
+    ],
+    "good": [
+      "主体清楚、还能拆出随身物件和场景的照片：一个人、一只狗、一辆自行车、一束花",
+      "几件日常物件可以并排成小景的静物：野餐、咖啡杯、帆布包",
+      "能收成地点或物件意象的小场所：小巷、灯塔、窗边的座位"
+    ],
+    "poor": [
+      "想把整张照片原样描下来，或保留全部细节和层次的需求，画面只留三段简笔",
+      "想用多种颜色、粗细变化的线、满幅涂绘，或在空白处加装饰的需求",
+      "想把标题写成心情、口号或感悟的需求，字标只取具体物件或地点",
+      "人群挤满、主体碎成许多分不清的小东西、找不到一件主物的照片"
+    ]
+  },
+  "en": {
+    "name": "Three-Scene Monoline",
+    "tagline": "Turns a photo into three single-colour line scenes on one ground line, under a bold rounded wordmark.",
+    "look": "The upper half keeps the photograph in its true photographic look, so the subject, the things carried and the place stay recognisable. The lower half is a single-colour shorthand drawing on a light warm ground, the hue taken from the photo's main colour and used alone, a high-key pale field against a steady ink line with the chroma held back; lines stay even in weight, contours stay open, and only a few spots are filled solid, so each form stands on one clean stroke. The subject, carried objects and scene become three small scenes side by side on one ground line, gathered into one small cluster at the centre of the lower half on a central axis, with wide margins, nothing touching the edges and nothing added in the empty space. Above each scene is a one-line two-character caption, and below sits a bold rounded wordmark, the largest element and the title, naming a specific object or place from the photo, lettered with the same pen as the line like a shop sign, in any language, with Chinese in simplified characters when Chinese is used, and with no reflective musings.",
+    "traits": [
+      "Even single-colour monoline",
+      "Three scenes on one ground line",
+      "Light warm ground, open contours",
+      "Bold rounded wordmark",
+      "Two-character captions"
+    ],
+    "good": [
+      "A clear subject that also yields carried objects and a place: a person, a dog, a bicycle, a bunch of flowers",
+      "Still lifes whose everyday things can sit side by side: a picnic, a cup of coffee, a canvas bag",
+      "A small place that can become an object or a location: an alley, a lighthouse, a seat by a window"
+    ],
+    "poor": [
+      "Requests to trace the whole photograph or keep every detail and layer, since only three shorthand scenes remain",
+      "Requests for several colours, lines of uneven weight, a fully filled drawing, or decoration in the empty space",
+      "Requests for a title that states a mood, a slogan or a reflection, since the wordmark names a specific object or place",
+      "Crowds, or a scatter of many tiny things with no one main subject"
+    ]
+  },
+  "ja": {
+    "name": "一本線の三景",
+    "tagline": "写真を、一本の地平線に並ぶ三つの単色線画にし、下に太い丸字を置きます。",
+    "look": "上半分は元の写真のまま、本物の写真の見え方を残し、主体と持ち物と場所が分かります。下半分は薄い暖色の地に、写真の主色だけを使った単色の線描で、明るい浅い地に落ち着いた墨線が乗り、彩度は抑え、線の太さは均一で輪郭は開いたまま、ところどころだけ塗り、形は一本のきれいな線で立ちます。主体と持ち物と場面は同じ地平線に横並びの三つの小さな情景になり、下半分の中央に小さな一塊として収まり、中軸に沿い、四辺の余白は広く、縁に触れず、余白に飾りは足しません。各場面の上には二字一行の短い注、その下中央には組の中でいちばん大きい太い丸字が題として座り、写真の具体的な物か場所の名を取り、字と線は同じペンで店の看板のように書き、感想は書かず、文字は言語を限らず、中国語を使うときは簡体字です。",
+    "traits": [
+      "均一な単色の一本線",
+      "同じ地平線の三つの小景",
+      "薄い暖色の地と開いた輪郭",
+      "太い丸字の題",
+      "二字一行の注"
+    ],
+    "good": [
+      "主体がはっきりし、持ち物と場所も拾える写真：人、犬、自転車、花束",
+      "日常の物を横に並べられる静物：ピクニック、コーヒー、帆布の袋",
+      "場所や物のイメージにまとめられる小さな場：路地、灯台、窓辺の席"
+    ],
+    "poor": [
+      "写真をそのまま描き写したい、細部や階層を全部残したい場合（残るのは三つの簡筆だけです）",
+      "何色も使いたい、線の太さを変えたい、画面を塗りつぶしたい、余白に飾りを足したい場合",
+      "題を気分やスローガンや感想にしたい場合（題は具体的な物か場所の名だけです）",
+      "人混み、または主になる一つが見つからない細かい物の散らばり"
+    ]
+  },
+  "ko": {
+    "name": "한 줄 세 장면",
+    "tagline": "사진을 한 지평선 위의 단색 세 장면으로 줄이고, 아래에 굵은 둥근 글자를 둡니다.",
+    "look": "위쪽은 원래 사진 그대로라 실제 사진의 모습이 남고, 주체와 들고 있는 물건과 장소가 알아보입니다. 아래쪽은 옅고 따뜻한 바닥 위의 단색 간결한 선화로, 색은 사진의 주된 색 하나만 쓰며, 밝은 얕은 바닥에 차분한 먹선이 서고 채도는 낮추며, 선 굵기는 고르고 윤곽은 열어 두며 군데군데만 채워서 형태가 한 줄의 고른 선으로 섭니다. 주체와 소지품과 장면은 같은 지평선 위에 나란히 놓인 세 개의 작은 장면이 되어 아래쪽 한가운데 작은 한 묶음으로 모이고, 중심축에 맞으며, 네 가장자리 여백은 넓고 가장자리에 닿지 않으며 빈칸에는 장식이 없습니다. 각 장면 위에는 두 글자가 한 줄로 붙고, 아래 가운데에는 묶음에서 가장 큰 굵고 둥근 글자가 제목으로 앉아 사진 속 구체적인 물건이나 장소의 이름을 달며, 글자와 선은 같은 펜으로 가게 간판처럼 쓰고 감상은 적지 않으며, 글자는 언어를 가리지 않고 중국어를 쓸 때는 간체입니다.",
+    "traits": [
+      "고른 굵기의 단색 선",
+      "한 지평선 위의 세 장면",
+      "옅고 따뜻한 바닥과 열린 윤곽",
+      "굵고 둥근 글자 제목",
+      "두 글자 한 줄 캡션"
+    ],
+    "good": [
+      "주체가 분명하고 소지품과 장소도 건질 수 있는 사진: 사람, 개, 자전거, 꽃다발",
+      "일상 물건을 나란히 놓을 수 있는 정물: 피크닉, 커피, 캔버스 가방",
+      "장소나 물건의 이미지로 줄일 수 있는 작은 곳: 골목, 등대, 창가 자리"
+    ],
+    "poor": [
+      "사진 전체를 그대로 베끼거나 세부와 층을 다 남기려는 경우(남는 것은 세 장면의 간결한 선뿐입니다)",
+      "여러 색, 굵기가 다른 선, 화면을 꽉 채운 칠, 빈칸의 장식을 원하는 경우",
+      "제목을 기분, 구호, 감상으로 쓰고 싶은 경우(제목은 구체적인 물건이나 장소의 이름입니다)",
+      "사람이 붐비거나, 중심이 될 하나가 없는 잘게 흩어진 물건들"
+    ]
+  },
+  "ar": {
+    "name": "مشاهد الخط الواحد",
+    "tagline": "يحوّل الصورة إلى ثلاثة مشاهد بلون واحد على خط أرض واحد، مع كلمة عريضة مستديرة في الأسفل.",
+    "look": "يبقى النصف العلوي الصورة الأصلية بمظهرها الفوتوغرافي، فتُعرف هوية العنصر والأشياء المحمولة والمكان. يتحول النصف السفلي إلى رسم مختصر بلون واحد على أرضية فاتحة دافئة، ويُؤخذ اللون من اللون الرئيس في الصورة ويُستخدم وحده، بأرضية فاتحة عالية الإضاءة مقابل خط حبر ثابت وتشبع مضبوط، وبخط متساوي السماكة وحدود مفتوحة وبقع مصمتة قليلة، بحيث يقوم كل شكل على خط واحد نظيف ثابت. تُصفّى عناصر الصورة والأشياء المحمولة ومفردات المشهد في ثلاثة مشاهد صغيرة متجاورة على خط أرض واحد، وتجتمع في عنقود صغير وسط النصف السفلي على محور مركزي، بهوامش عريضة من الجهات الأربع، من غير أن يلمس الرسم الحافة ومن غير زخرفة في الفراغ. فوق كل مشهد تعليق من محرفين في سطر واحد، وفي الوسط من الأسفل علامة لفظية عريضة بحروف مستديرة، هي أكبر عنصر في المجموعة وعنوانها، وتسمّي شيئاً أو مكاناً بعينه من الصورة، وتُرسم الحروف بالقلم نفسه ككتابة لافتة محل، بأي لغة، وتكون الصينية عند استخدامها بالأحرف المبسطة، ومن دون خواطر تأملية.",
+    "traits": [
+      "خط أحادي متساوٍ بلون واحد",
+      "ثلاثة مشاهد على خط أرض واحد",
+      "أرضية فاتحة دافئة وحدود مفتوحة",
+      "علامة لفظية عريضة مستديرة",
+      "تعليق من محرفين"
+    ],
+    "good": [
+      "صورة ذات عنصر واضح يمكن استخراج أشياء محمولة ومكان منه: شخص، كلب، دراجة، باقة زهر",
+      "طبيعة صامتة يمكن صف أغراضها اليومية: نزهة، فنجان قهوة، حقيبة قماشية",
+      "مكان صغير يمكن تلخيصه إلى شيء أو موقع: زقاق، منارة، مقعد عند النافذة"
+    ],
+    "poor": [
+      "طلب نقل الصورة كاملة أو الإبقاء على كل التفاصيل والطبقات، إذ لا يبقى سوى ثلاثة مشاهد مختصرة",
+      "طلب عدة ألوان أو خطوط متفاوتة السماكة أو طلاء يملأ المساحة أو زخرفة في الفراغ",
+      "طلب عنوان يعبّر عن مزاج أو شعار أو خاطرة، إذ تسمّي العلامة شيئاً أو مكاناً محدداً",
+      "زحام، أو أشياء صغيرة مبعثرة بلا عنصر رئيسي واحد"
+    ]
+  }
+}

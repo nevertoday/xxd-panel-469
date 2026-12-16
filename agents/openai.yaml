@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 469"
+  short_description: "单线三景：把照片收成同一地平线上的三段单色简笔，下面配一个粗圆字标"
+  default_prompt: "Use $xxd-panel-469 to turn my photo into Three-Scene Monoline artwork."
